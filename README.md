@@ -6,7 +6,7 @@ I am a Computer Science Engineering student with a strong interest in Software D
 
 - 💻 **Full-Stack Development:** Experienced in building web applications using the MERN Stack.
 - ☕ **Programming & DSA:** Practicing problem-solving ,  Data Structures & Algorithms Using Java.
-- 🧩 **Problem Solving:** Solved 150+ problems on LeetCode.
+- 🧩 **Problem Solving:** Solved 200+ problems on LeetCode.
 - 🗄️ **Backend & Databases:** Interested in SQL, Database Management, and Backend Systems.
 - 🤖 **AI Application Development:** Exploring Generative AI and LLM Integration.
   
